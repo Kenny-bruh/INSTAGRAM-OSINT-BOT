@@ -1,5 +1,5 @@
 # INSTAGRAM-OSINT-BOT
-Next‑Gen OSINT Bot for Instagram – multifunctional, private, and secure. Supports phone/vehicle/Aadhaar/Telegram/leak lookups. Includes credit system, gift codes, Telegram admin panel. Developed by @kewaire_ &amp; @kzr0x.
+Next‑Gen OSINT Bot for Instagram – multifunctional, private, and secure. Supports phone/vehicle/Aadhaar/Telegram/leak lookups. Includes credit system, gift codes, Telegram admin panel. Developed by @kzr0x.
 
 
 ```markdown
@@ -193,7 +193,7 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 
 🙏 Credits
 
-· Developer – @kewaire_ (Instagram) · @kzr0x (Telegram)
+· Developer – @kzr0x (Telegram)
 · Telegram Channel – @Api_wallah – For API updates and support.
 · Libraries – instagrapi · requests
 · Open‑Source Community – For the amazing tools and APIs that make this possible.
